@@ -1,0 +1,21 @@
+# Example configuration for CAM → Cell flows
+paths:
+  input_excel: examples/example_workbook.xlsx
+  output_excel: examples/output_cam_to_cell.xlsx
+
+sheets:
+  supply: "1 - Supply"
+  demand: "1 - Demand"
+  template: "1 - Output"
+
+columns:
+  group_col: "Unnamed: 0"
+  importer_col: "Unnamed: 1"
+  exporter_col: "Years"
+
+years: [2018, 2019]
+
+loss_rate: 0.05  # treat as process loss fraction (exports ≤ supply × (1 − loss_rate))
+
+# Reference external scoring matrix file
+scoring_matrix_file: config/scores_cam_to_cell.yaml

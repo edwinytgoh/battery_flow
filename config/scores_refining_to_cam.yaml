@@ -1,0 +1,37 @@
+# Scoring matrix for Refining → CAM trade flows (Lithium-specific)
+# Negative scores for Undercapacity heavily penalize unmet demand
+scoring_matrix:
+  - { importer: "Mainland China", exporter: "Mainland China", score: 100 }
+  - { importer: "Mainland China", exporter: "North America", score: 5 }
+  - { importer: "Mainland China", exporter: "Europe", score: 20 }
+  - { importer: "Mainland China", exporter: "East Asia", score: 20 }
+  - { importer: "Mainland China", exporter: "Rest of the World", score: 100 }
+  - { importer: "Mainland China", exporter: "Undercapacity", score: -100 }
+
+  - { importer: "North America", exporter: "Mainland China", score: 10 }
+  - { importer: "North America", exporter: "North America", score: 100 }
+  - { importer: "North America", exporter: "Europe", score: 30 }
+  - { importer: "North America", exporter: "East Asia", score: 30 }
+  - { importer: "North America", exporter: "Rest of the World", score: 100 }
+  - { importer: "North America", exporter: "Undercapacity", score: -100 }
+
+  - { importer: "Europe", exporter: "Mainland China", score: 50 }
+  - { importer: "Europe", exporter: "North America", score: 20 }
+  - { importer: "Europe", exporter: "Europe", score: 90 }
+  - { importer: "Europe", exporter: "East Asia", score: 90 }
+  - { importer: "Europe", exporter: "Rest of the World", score: 20 }
+  - { importer: "Europe", exporter: "Undercapacity", score: -100 }
+
+  - { importer: "East Asia", exporter: "Mainland China", score: 60 }
+  - { importer: "East Asia", exporter: "North America", score: 40 }
+  - { importer: "East Asia", exporter: "Europe", score: 30 }
+  - { importer: "East Asia", exporter: "East Asia", score: 100 }
+  - { importer: "East Asia", exporter: "Rest of the World", score: 100 }
+  - { importer: "East Asia", exporter: "Undercapacity", score: -100 }
+
+  - { importer: "Rest of the World", exporter: "Mainland China", score: 70 }
+  - { importer: "Rest of the World", exporter: "North America", score: 40 }
+  - { importer: "Rest of the World", exporter: "Europe", score: 30 }
+  - { importer: "Rest of the World", exporter: "East Asia", score: 80 }
+  - { importer: "Rest of the World", exporter: "Rest of the World", score: 100 }
+  - { importer: "Rest of the World", exporter: "Undercapacity", score: -100 }
